@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>母亲节快乐</title>  
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style_main.css">
+   
+</head>
+
+<body>
+
+    <audio id="music1" loop>
+        <source src="audio/NiceJob.mp3" type="audio/mpeg">
+    </audio>
+    <div id="music-toggle" class="music-icon">⭐</div>
+
+    <header>
+        <h2 class="titles">To 妈妈大人:</h2>
+    </header>
+
+    <div class="photo-container">
+        <img src="images/chiikawa.png" class="main-image">
+    </div>
+
+    <!--找个文案，复制粘贴下来-->
+    
+   <div class="container">
+        <p class="typewriter line1">首先祝您母亲节快乐!</p>
+        <p class="typewriter line2">感谢您这些年辛苦操心</p>    
+        <p class="typewriter line3">我的吃喝拉撒、情绪脾气，</p>
+        <p class="typewriter line4">还包容我偶尔的叛逆和懒癌晚期。</p>
+        <p class="typewriter line5">这辈子最大的幸运，</p>
+        <p class="typewriter line6">就是投胎选对了您这位神仙妈妈。</p>
+        <p class="typewriter line7">我不发誓以后多厉害、给您多大富贵，</p>
+        <p class="typewriter line8">就踏踏实实做到：少惹您生气，</p>
+        <p class="typewriter line9">多陪您唠嗑，听话不顶嘴，</p>
+        <p class="typewriter line10">常给您买点爱吃的小零食。</p>
+        <p class="typewriter line11">愿我妈妈大人永远貌美心情好，</p>
+        <p class="typewriter line12">少操心、多享福，吃饭倍香，</p>
+        <p class="typewriter line13">每天开开心心，永远年轻不老！</p>
+    </div>
+
+    <div class="end">❤️ 您的专属皮夹克 ❤️</div> 
+
+    <script>
+        const audio = document.getElementById('music1');
+        
+        // Función para intentar reproducir
+        function playAudio() {
+            audio.play().catch(error => {
+                console.log("Esperando interacción del usuario...");
+            });
+        }
+
+        // Intentar sonar en cuanto cargue la página
+        window.addEventListener('load', playAudio);
+
+        // Si falla, sonar al primer clic que haga en cualquier parte
+        document.body.addEventListener('click', playAudio, { once: true });
+    </script>
+
+</body> 
+
+
+</html> 

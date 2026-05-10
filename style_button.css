@@ -1,0 +1,60 @@
+/*BUTTON PAGE*/
+
+@font-face {
+    font-family: ZCOOL KuaiLe;
+    src: url(fonts/ZCOOLKuaiLe-Regular.ttf);
+}
+
+@font-face {
+    font-family: Noto Sans SC;
+    src: url(fonts/NotoSansSC-Regular.ttf);
+}
+
+body {
+  margin: 0;
+  height: 100vh;         
+  display: flex;         
+  justify-content: center; 
+  align-items: center;
+  background-color: #f7e9eb;
+}
+
+.buttons {
+    text-decoration: none;
+    background-color: #e67787;
+    color: white;
+    width: 120px; 
+    height: 120px;       
+    border-radius: 50%;   
+    border: none;
+    font-family: "ZCOOL KuaiLe", "Noto Sans SC", "Arial";
+    font-size: 1.1em;
+    cursor: pointer;
+    box-shadow: 0 0 0 0 rgba(230, 119, 135, 0.7);
+    
+    /* Animación de latido */
+    animation: pulse 2s infinite;
+    transition: transform 0.3s ease;
+}
+
+/* Efecto al pasar el ratón o tocar con el dedo */
+.buttons:hover {
+    transform: scale(1.1);
+    background-color: #db5668;
+}
+
+/* Definición del latido (efecto de ondas) */
+@keyframes pulse {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(230, 119, 135, 0.7);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 15px rgba(230, 119, 135, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(230, 119, 135, 0);
+  }
+}
